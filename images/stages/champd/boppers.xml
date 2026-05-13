@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="boppers.png" width="375" height="248">
+	<SubTexture name="boppers0000" x="2" y="2" width="116" height="244" rotated="true" frameX="-0" frameY="-13" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0001" x="2" y="2" width="116" height="244" rotated="true" frameX="-0" frameY="-13" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0002" x="120" y="2" width="122" height="242" rotated="true" frameX="-0" frameY="-8" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0003" x="120" y="2" width="122" height="242" rotated="true" frameX="-0" frameY="-8" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0004" x="244" y="2" width="129" height="221" rotated="true" frameX="-12" frameY="-0" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0005" x="244" y="2" width="129" height="221" rotated="true" frameX="-12" frameY="-0" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0006" x="244" y="2" width="129" height="221" rotated="true" frameX="-12" frameY="-0" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0007" x="244" y="2" width="129" height="221" rotated="true" frameX="-12" frameY="-0" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0008" x="244" y="2" width="129" height="221" rotated="true" frameX="-12" frameY="-0" frameWidth="244" frameHeight="130"/>
+	<SubTexture name="boppers0009" x="244" y="2" width="129" height="221" rotated="true" frameX="-12" frameY="-0" frameWidth="244" frameHeight="130"/>
+</TextureAtlas>

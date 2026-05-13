@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="400" y="285" flipX="true" camy="200" icon="gene" color="#666666" holdTime="6">
+	<anim name="idle" anim="gene idle"/>
+	<anim name="singDOWN" anim="gene down" x="111" y="-189"/>
+	<anim name="singRIGHT" anim="gene right" x="81" y="-198"/>
+	<anim name="singLEFT" anim="gene left" x="103" y="-260"/>
+	<anim name="singUP" anim="gene up" x="139" y="-366"/>
+</character>

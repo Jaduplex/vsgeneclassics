@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/champd/" name="champd" zoom="0.78">
+	<sprite x="-76" scroll="0.85" sprite="back" y="-208" type="none" scale="2" name="back"/>
+	<sprite scrolly="0.95" x="1396" sprite="boppers" y="148" type="beat" scale="2" scrollx="0.9" name="boppers"/>
+	<sprite x="28" sprite="ground" y="504" type="none" scale="2" name="ground"/>
+	<sprite x="69" scroll="1.05" sprite="lights" y="55" type="none" scale="2" name="lights"/>
+	<girlfriend x="420" scroll="1" y="-45"/>
+	<dad x="-39" y="7"/>
+	<boyfriend x="1022" y="36"/>
+</stage>

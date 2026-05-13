@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-stage>
+<stage startCamPosX="350" startCamPosY="250" folder="stages/nojoke/" zoom="0.75" name="nojoke">
+	<sprite scrolly="0.25" x="-635" sprite="bg" y="-361" type="none" scale="1.5" scrollx="0.5" name="bg"/>
+	<girlfriend x="262" scroll="1" y="590"/>
+	<sprite x="-391" sprite="ground" y="-442" type="none" scale="1.5" name="ground"/>
+	<dad x="-143" y="516"/>
+	<boyfriend x="937" y="542"/>
+	<sprite x="-232" scroll="1.25" sprite="curtains" y="70" type="none" scale="1.5" name="curtains"/>
+</stage>

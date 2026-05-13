@@ -1,0 +1,15 @@
+{
+	"customValues": {},
+	"color": "#666666",
+	"opponentModeAllowed": true,
+	"icon": "gene",
+	"difficulties": [
+		"normal"
+	],
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Mad Verses",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 175
+}

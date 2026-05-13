@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/madverses/" name="madverses" zoom="0.8">
+	<sprite x="-606" scroll="0.25" sprite="sky" y="-225" type="none" scale="2" name="sky"/>
+	<sprite x="-292" scroll="0.6" sprite="buildingsfar" y="-150" type="none" scale="2" name="buildingsfar"/>
+	<sprite x="-62" scroll="0.75" sprite="buildingsclose" y="186" type="none" scale="2" name="buildingsclose"/>
+	<sprite x="-133" sprite="bridge" y="260" type="none" scale="2" scrollx="0.8" name="bridge"/>
+	<sprite scrolly="1.05" x="1579" sprite="timetower" y="70" type="none" scale="2" scrollx="0.9" name="timetower"/>
+	<sprite x="-817" scroll="1.1" sprite="tilttower" y="803" type="none" scale="2" name="tilttower"/>
+	<sprite x="-119.000009996024" sprite="ground" y="862.000004624145" type="none" skewx="7.49701815720982e-07" scalex="2" scaley="1.99999998258326" name="ground"/>
+	<girlfriend x="415" scroll="1" y="35"/>
+	<dad x="-205" y="62"/>
+	<boyfriend x="1325" y="65"/>
+	<sprite scrolly="1.25" x="-231" sprite="flames" y="697" type="none" scale="2" scrollx="0.25" name="flames"/>
+</stage>
